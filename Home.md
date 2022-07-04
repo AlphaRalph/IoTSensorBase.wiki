@@ -2,13 +2,12 @@ Welcome to the IoTSensorBase wiki!
 
 This project can be devided into three parts.
 * programming Python
-* programming C#
-  open topics: max batchsize
+* programming C# <br />
+  open topics: max batchsize <br />
                timestamp when data was sent
 * working in AWS-Cloud
 
-![Uploading IoT-SensorBase.vpd.png…]()
-
+![IoT-SensorBase vpd](https://user-images.githubusercontent.com/76901037/177160665-87418583-da9d-4417-894f-600815bd35b0.png)
 
 Python is used to connect to various sensors and gather data.
 Sensordata is stored in a Mongo-DB.
